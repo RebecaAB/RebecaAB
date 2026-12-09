@@ -1,16 +1,18 @@
-## Hi there 👋
+<div align="left">
+  <img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/POWERBI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+  <img src="https://img.shields.io/badge/POSTGRESQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/NEO4J-008CC1?style=for-the-badge&logo=neo4j&logoColor=white" alt="Neo4j" />
+</div>
 
-<!--
-**RebecaAB/RebecaAB** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## ★ Sobre Mim
 
-Here are some ideas to get you started:
+De forma breve, meu nome é **Rebeca Batista** e sou estudante de **Ciência de Dados e Machine Learning** no UniCEUB. Sou uma pessoa movida pela curiosidade, que gosta de **criar e buscar soluções práticas para problemas** — especialmente quando o desafio envolve dados desorganizados, estruturá-los e descobrir o que eles realmente têm a dizer.<br>
+Acredito que uma boa análise começa muito antes dos gráficos: está na **limpeza, organização e modelagem dos dados**, garantindo uma base confiável para gerar **insights estratégicos** que apoiem a tomada de decisão.<br>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Com esse foco, estou em busca da minha **primeira oportunidade de estágio** para aplicar o que venho construindo na prática, aprender com novos desafios e evoluir continuamente na área.<br>
+
+* ☆ **Áreas de interesse:** Tratamento e Limpeza de Dados (ETL), Análise de Dados, Business Intelligence e Geração de Insights.
+* ☆ **Stack principal:** Python (Pandas, NumPy), PostgreSQL, Neo4j, Power BI, Excel.
+* ☆ **Explorando:** JavaScript e Bootstrap 5.
+
