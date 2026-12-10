@@ -13,6 +13,6 @@ Acredito que uma boa análise começa muito antes dos gráficos: está na **limp
 Com esse foco, estou em busca da minha **primeira oportunidade de estágio** para aplicar o que venho construindo na prática, aprender com novos desafios e evoluir continuamente na área.<br>
 
   * ☆ **Áreas de interesse:** Tratamento e Limpeza de Dados (ETL), Análise de Dados, Business Intelligence e Geração de Insights.<br>
-  * ☆ **Stack principal:** Python (Pandas, NumPy), PostgreSQL, Neo4j, Power BI, Excel.<br>
+  * ☆ **Stack principal:** Python, PostgreSQL, Neo4j, Power BI, Excel.<br>
   * ☆ **Explorando:** JavaScript e Bootstrap 5.<br>
 
