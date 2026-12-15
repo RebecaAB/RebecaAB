@@ -17,8 +17,4 @@ Com esse foco, estou em busca da minha **primeira oportunidade de estágio** par
   * ☆ **Stack principal:** Python, PostgreSQL, Power BI e Neo4j <br>
   * ☆ **Explorando:** HTML, CSS, JavaScript e Bootstrap 5.<br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RebecaAB/RebecaAB/output/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RebecaAB/RebecaAB/output/snake.svg">
-  <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/RebecaAB/RebecaAB/output/snake.svg">
-</picture>
+
