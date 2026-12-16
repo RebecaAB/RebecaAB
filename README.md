@@ -5,6 +5,9 @@
   <img src="https://img.shields.io/badge/NEO4J-008CC1?style=for-the-badge&logo=neo4j&logoColor=white" alt="Neo4j" />
   <img src="https://img.shields.io/badge/UDEMY-EC5252?style=for-the-badge&logo=udemy&logoColor=white" alt="Udemy" />
 </div>
+<div align="left">
+  <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
+</div>
 
 ## ★ Sobre Mim
 
